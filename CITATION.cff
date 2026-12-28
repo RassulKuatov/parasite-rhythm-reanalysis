@@ -18,6 +18,4 @@ keywords:
   - Plasmodium
   - reanalysis
 repository-code: "https://github.com/RassulKuatov/parasite-rhythm-reanalysis"
-# After the Zenodo record exists, add:
-
-#   doi: "10.5281/zenodo.<record number>"
+doi: "10.5281/zenodo.25701559"
