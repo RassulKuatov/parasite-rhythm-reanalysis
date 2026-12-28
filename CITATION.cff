@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the result tables, please cite them as below."
+title: "Reanalysis of parasite time-course transcriptomes: code and result tables"
+type: software
+authors:
+  - family-names: Kuatov
+    given-names: Rassul
+    orcid: "https://orcid.org/0009-0004-2879-5316"
+    affiliation: "Independent researcher, Astana, Kazakhstan"
+license: MIT
+abstract: >-
+  Code and result tables for a reanalysis of published Plasmodium time-course
+  transcriptomes in which the comparison of two lists of rhythmic genes is
+  replaced by a direct test of differential rhythmicity.
+keywords:
+  - circadian rhythms
+  - differential rhythmicity
+  - Plasmodium
+  - reanalysis
+repository-code: "https://github.com/RassulKuatov/parasite-rhythm-reanalysis"
+# After the Zenodo record exists, add:
+
+#   doi: "10.5281/zenodo.<record number>"

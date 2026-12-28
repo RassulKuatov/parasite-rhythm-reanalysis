@@ -1,0 +1,5 @@
+setting,label,genes_tested,rhythmic_matched,rhythmic_mismatched,rhythmic_in_both,matched_only,lost_percent
+1,"log2 CPM, mean count >= 10 | window 21-27 h",4759,2820,1937,1444,1376,48.8
+2,"log2 CPM, mean count >= 10 | fixed 24 h",4759,2487,1682,1116,1371,55.1
+3,"TMM + voom, authors' filter | fixed 24 h",4942,2803,1998,1333,1470,52.4
+4,"TMM + voom, authors' filter | window 21-27 h",4942,3130,2233,1671,1459,46.6
