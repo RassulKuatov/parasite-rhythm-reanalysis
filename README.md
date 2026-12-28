@@ -7,7 +7,9 @@ detection settings, the amplitude cutoff and the design is measured.
 
 Repository: https://github.com/RassulKuatov/parasite-rhythm-reanalysis
 
-Preprint: *(bioRxiv link goes here once posted)*
+Archived at Zenodo: https://doi.org/10.5281/zenodo.25701559
+
+Preprint: https://doi.org/10.5281/zenodo.25703543
 
 Author: Rassul Kuatov, independent researcher, Astana, Kazakhstan.
 ORCID [0009-0004-2879-5316](https://orcid.org/0009-0004-2879-5316)
